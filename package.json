@@ -1,0 +1,14 @@
+{
+    "name": "junit-html-reporter",
+    "version": "1.0.5",
+    "description": "Convert JUnit/TestNG XML reports into readable HTML reports.",
+    "main": "lib/generateReport.js",
+    "bin": {
+        "junit-html-reporter": "./bin/index.js"
+    },
+    "dependencies": {
+        "xml2js": "^0.4.23"
+    },
+    "author": "Jayaraju Metta",
+    "license": "MIT"
+}
